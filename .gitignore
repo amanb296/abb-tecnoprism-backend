@@ -1,0 +1,10 @@
+.env
+.venv
+__pycache__
+uv.lock
+docker
+# Dockerfile
+# livekit.toml
+transcript.txt
+# scratch.py
+# scratch_out.txt
